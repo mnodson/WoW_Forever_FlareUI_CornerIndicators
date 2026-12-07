@@ -86,6 +86,7 @@ D.LAYER_LEVEL = { underBorder = 3, underIcons = 4, overIcons = 11 }
 -- FAMILIES: a single-target buff and its group-wide version, by a rank 1 spell ID each (the names come
 -- from the client, so they're in its language). An indicator for either name matches both, unless its
 -- "Also match" switch is off (ind.family == false).
+-- (Salvation, Light and Sanctuary aren't in the Forever client: their IDs don't resolve)
 D.FAMILIES = {
     { 1126, 21849 },   -- Mark of the Wild, Gift of the Wild
     { 1459, 23028 },   -- Arcane Intellect, Arcane Brilliance
@@ -95,9 +96,6 @@ D.FAMILIES = {
     { 19740, 25782 },  -- Blessing of Might, Greater Blessing of Might
     { 19742, 25894 },  -- Blessing of Wisdom, Greater Blessing of Wisdom
     { 20217, 25898 },  -- Blessing of Kings, Greater Blessing of Kings
-    { 1038, 25895 },   -- Blessing of Salvation, Greater Blessing of Salvation
-    { 19977, 25890 },  -- Blessing of Light, Greater Blessing of Light
-    { 20911, 25899 },  -- Blessing of Sanctuary, Greater Blessing of Sanctuary
 }
 
 function D.Db()
