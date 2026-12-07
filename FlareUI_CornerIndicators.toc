@@ -2,7 +2,7 @@
 ## Title: FlareUI: Corner Indicators
 ## Notes: Grid2-style buff and curable-debuff indicators on FlareUI's party and raid frames. Unofficial plugin; not made by FlareUI's author. /fci
 ## Author: Asimo_Dev
-## Version: 1.1.0
+## Version: 1.1.1
 ## Category: User Interface
 ## IconTexture: Interface\AddOns\FlareUI_CornerIndicators\Media\Icon
 ## Dependencies: FlareUI

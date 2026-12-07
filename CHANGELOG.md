@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.1.1
 
 - Removed the Blessing of Salvation, Light and Sanctuary pairs from the group-buff table: those spells aren't in the Forever client.
 
