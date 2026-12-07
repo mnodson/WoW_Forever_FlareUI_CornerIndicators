@@ -779,9 +779,10 @@ function T.FillParty(on)
         if IsInRaid() or (LEM and LEM.IsInEditMode and LEM:IsInEditMode()) then return end
         partyFilled = true
         local preview = ns.EditPreviewing
-        ns.EditPreviewing = function() return true end
+        -- (swapped for the one call, so FlareUI draws its sample tiles; put back at once)
+        ns.EditPreviewing = function() return true end -- luacheck: ignore 122
         local ok, err = pcall(PF.Refresh, PF)
-        ns.EditPreviewing = preview
+        ns.EditPreviewing = preview -- luacheck: ignore 122
         if not ok then geterrorhandler()(err) end
         for _, f in ipairs(PartyMembers()) do
             KeepFull(f)
