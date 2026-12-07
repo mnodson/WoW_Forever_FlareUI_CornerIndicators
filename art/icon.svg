@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+<radialGradient id="stone" cx="0.5" cy="0.45" r="0.62"><stop offset="0" stop-color="#2B3A4A"/><stop offset="1" stop-color="#0A0E14"/></radialGradient>
+<radialGradient id="glow" cx="0.5" cy="0.45" r="0.35"><stop offset="0" stop-color="#E8C77A" stop-opacity="0.22"/><stop offset="1" stop-color="#E8C77A" stop-opacity="0"/></radialGradient>
+<radialGradient id="core"><stop offset="0" stop-color="#F3E3BC" stop-opacity="0.9"/><stop offset="1" stop-color="#F3E3BC" stop-opacity="0"/></radialGradient>
+<filter id="grain" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" seed="7"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.9 0.55"/></filter>
+<radialGradient id="inshade" cx="0.4" cy="0.4" r="0.75"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.45"/></radialGradient>
+<filter id="shadow" x="-0.2" y="-0.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="6"/></filter>
+<linearGradient id="g_top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A97B2D"/><stop offset="0.5" stop-color="#D4AE5D"/><stop offset="1" stop-color="#A97B2D"/></linearGradient>
+<linearGradient id="g_left" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#906623"/><stop offset="0.5" stop-color="#B68736"/><stop offset="1" stop-color="#906623"/></linearGradient>
+<linearGradient id="g_right" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5E3E14"/><stop offset="0.5" stop-color="#734E19"/><stop offset="1" stop-color="#5E3E14"/></linearGradient>
+<linearGradient id="g_bottom" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#472F10"/><stop offset="0.5" stop-color="#553813"/><stop offset="1" stop-color="#472F10"/></linearGradient>
+<linearGradient id="t0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5D9FEC"/><stop offset="1" stop-color="#265A97"/></linearGradient>
+<linearGradient id="t1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#AC69E6"/><stop offset="1" stop-color="#642F92"/></linearGradient>
+<linearGradient id="t2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#58B866"/><stop offset="1" stop-color="#216D2D"/></linearGradient>
+<clipPath id="tile_clip"><rect x="71.17" y="315.90" width="124.93" height="124.93" rx="3.07"/></clipPath>
+<linearGradient id="t3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CB8550"/><stop offset="1" stop-color="#7D451B"/></linearGradient>
+</defs>
+<rect width="512" height="512" fill="url(#stone)"/>
+<rect width="512" height="512" filter="url(#grain)"/>
+<rect width="512" height="512" fill="url(#glow)"/>
+<circle cx="256.0" cy="256.0" r="51.20" fill="url(#core)"/>
+<polygon points="0.00,0.00 512.00,0.00 475.14,36.86 36.86,36.86" fill="url(#g_top)"/>
+<polygon points="36.86,475.14 475.14,475.14 512.00,512.00 0.00,512.00" fill="url(#g_bottom)"/>
+<polygon points="0.00,0.00 36.86,36.86 36.86,475.14 0.00,512.00" fill="url(#g_left)"/>
+<polygon points="475.14,36.86 512.00,0.00 512.00,512.00 475.14,475.14" fill="url(#g_right)"/>
+<rect x="36.86" y="36.86" width="438.27" height="438.27" fill="none" stroke="#050403" stroke-width="2"/>
+<rect x="3" y="3" width="506" height="506" fill="none" stroke="#050403" stroke-width="6"/>
+<rect x="54.78" y="58.78" width="157.70" height="157.70" fill="#000" fill-opacity="0.6" filter="url(#shadow)"/>
+<polygon points="54.78,54.78 212.48,54.78 196.10,71.17 71.17,71.17" fill="url(#g_top)"/>
+<polygon points="71.17,196.10 196.10,196.10 212.48,212.48 54.78,212.48" fill="url(#g_bottom)"/>
+<polygon points="54.78,54.78 71.17,71.17 71.17,196.10 54.78,212.48" fill="url(#g_left)"/>
+<polygon points="196.10,71.17 212.48,54.78 212.48,212.48 196.10,196.10" fill="url(#g_right)"/>
+<rect x="71.17" y="71.17" width="124.93" height="124.93" rx="3.07" fill="url(#t0)" stroke="#050403" stroke-width="3"/>
+<rect x="71.17" y="71.17" width="124.93" height="124.93" rx="3.07" fill="url(#inshade)"/>
+<rect x="299.52" y="58.78" width="157.70" height="157.70" fill="#000" fill-opacity="0.6" filter="url(#shadow)"/>
+<polygon points="299.52,54.78 457.22,54.78 440.83,71.17 315.90,71.17" fill="url(#g_top)"/>
+<polygon points="315.90,196.10 440.83,196.10 457.22,212.48 299.52,212.48" fill="url(#g_bottom)"/>
+<polygon points="299.52,54.78 315.90,71.17 315.90,196.10 299.52,212.48" fill="url(#g_left)"/>
+<polygon points="440.83,71.17 457.22,54.78 457.22,212.48 440.83,196.10" fill="url(#g_right)"/>
+<rect x="315.90" y="71.17" width="124.93" height="124.93" rx="3.07" fill="url(#t1)" stroke="#050403" stroke-width="3"/>
+<rect x="315.90" y="71.17" width="124.93" height="124.93" rx="3.07" fill="url(#inshade)"/>
+<rect x="54.78" y="303.52" width="157.70" height="157.70" fill="#000" fill-opacity="0.6" filter="url(#shadow)"/>
+<polygon points="54.78,299.52 212.48,299.52 196.10,315.90 71.17,315.90" fill="url(#g_top)"/>
+<polygon points="71.17,440.83 196.10,440.83 212.48,457.22 54.78,457.22" fill="url(#g_bottom)"/>
+<polygon points="54.78,299.52 71.17,315.90 71.17,440.83 54.78,457.22" fill="url(#g_left)"/>
+<polygon points="196.10,315.90 212.48,299.52 212.48,457.22 196.10,440.83" fill="url(#g_right)"/>
+<rect x="71.17" y="315.90" width="124.93" height="124.93" rx="3.07" fill="url(#t2)" stroke="#050403" stroke-width="3"/>
+<rect x="71.17" y="315.90" width="124.93" height="124.93" rx="3.07" fill="url(#inshade)"/>
+<g clip-path="url(#tile_clip)"><path d="M133.63,378.37 L78.56,454.17 A93.70,93.70 0 0 1 133.63,284.67 Z" fill="#000" fill-opacity="0.68"/><line x1="133.63" y1="378.37" x2="78.56" y2="454.17" stroke="#FFF4C8" stroke-width="7.17"/></g>
+<rect x="299.52" y="303.52" width="157.70" height="157.70" fill="#000" fill-opacity="0.6" filter="url(#shadow)"/>
+<polygon points="299.52,299.52 457.22,299.52 440.83,315.90 315.90,315.90" fill="url(#g_top)"/>
+<polygon points="315.90,440.83 440.83,440.83 457.22,457.22 299.52,457.22" fill="url(#g_bottom)"/>
+<polygon points="299.52,299.52 315.90,315.90 315.90,440.83 299.52,457.22" fill="url(#g_left)"/>
+<polygon points="440.83,315.90 457.22,299.52 457.22,457.22 440.83,440.83" fill="url(#g_right)"/>
+<rect x="315.90" y="315.90" width="124.93" height="124.93" rx="3.07" fill="url(#t3)" stroke="#050403" stroke-width="3"/>
+<rect x="315.90" y="315.90" width="124.93" height="124.93" rx="3.07" fill="url(#inshade)"/>
+</svg>

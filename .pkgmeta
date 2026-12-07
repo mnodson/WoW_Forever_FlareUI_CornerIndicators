@@ -1,0 +1,10 @@
+package-as: FlareUI_CornerIndicators
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
+ignore:
+  - scripts
+  - art
+  - dist
+  - .luacheckrc
+  - README.md
